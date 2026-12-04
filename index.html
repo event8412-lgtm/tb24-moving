@@ -1,0 +1,2313 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>소형짐 | 수도권 소형 이사 · 중고 가구·가전 운반 · 분해·조립</title>
+  <meta name="description" content="혼자 옮기기 버거운 짐, 소형짐에 맡기세요. 수도권 전 지역 원룸 소형 이사, 중고 가구·가전 안전 운반, 실내 배치 및 분해·조립 대행. 박스 개수나 사진 한 장으로 빠르게 견적을 안내해 드립니다.">
+  <meta name="keywords" content="소형짐, 수도권 소형 이사, 원룸 이사, 자취방 이사, 중고 가구 운반, 중고 가전 운반, 가구 분해 조립, 용달, 안전 배치">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://내사이트.vercel.app/">
+
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/jpeg" href="logo/4.jpg">
+  <link rel="apple-touch-icon" href="logo/4.jpg">
+
+  <!-- 카카오톡 · SNS 공유용 오픈그래프 -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="소형짐">
+  <meta property="og:title" content="소형짐 | 혼자 옮기기 버거운 짐, 소형짐에 맡기세요">
+  <meta property="og:description" content="수도권 전 지역 소형 이사·중고 가구·가전 운반·안전 배치·분해·조립 대행. 박스 개수나 사진만 올려 주시면 빠르게 견적을 안내해 드립니다.">
+  <meta property="og:url" content="https://내사이트.vercel.app/">
+  <meta property="og:image" content="https://내사이트.vercel.app/imege/1.webp">
+  <meta property="og:image:alt" content="원룸 실내에 깔끔하게 정리된 이사 박스들과 소형 가구">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="소형짐 | 수도권 소형 이사 · 가구·가전 운반">
+  <meta name="twitter:description" content="전용 차량과 보호 보강재로 안전하게 운반하고 원하는 자리까지 배치해 드립니다.">
+  <meta name="twitter:image" content="https://내사이트.vercel.app/imege/1.webp">
+
+  <!-- Pretendard 웹폰트 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+  <style>
+    :root {
+      /* 사진 속 보호 보강재에서 뽑은 메인 색 + 레퍼런스의 로열 블루 강조색 */
+      --navy: #142744;
+      --navy-soft: #1E3A63;
+      --navy-card: #1B3357;
+      --blue: #1F64E8;
+      --blue-hover: #1752C7;
+      --blue-tint: #EEF4FF;
+
+      /* 텍스트 & 표면 컬러 */
+      --ink: #111827;
+      --ink-secondary: #4B5563;
+      --ink-muted: #6B7280;
+      --line: #E5E9F0;
+      --bg-white: #FFFFFF;
+      --bg-gray: #F4F6FA;
+      --bg-gray-alt: #F5F7FA;
+      --bg-footer: #EAEFF5;
+
+      /* 레이아웃 수치 */
+      --container: 1120px;
+      --header-h: 68px;
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 12px);
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: var(--ink);
+      background-color: var(--bg-white);
+      line-height: 1.6;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* =========================
+       상단 고정 내비게이션
+       ========================= */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      height: var(--header-h);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(229, 233, 240, 0.75);
+      transition: box-shadow 0.25s ease;
+    }
+
+    .site-header.is-scrolled {
+      box-shadow: 0 6px 24px rgba(17, 24, 39, 0.06);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--navy);
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--blue);
+      display: grid;
+      place-items: center;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .desktop-nav a {
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .desktop-nav a:hover,
+    .desktop-nav a.is-active {
+      color: var(--blue);
+      background-color: var(--blue-tint);
+    }
+
+    .desktop-nav .nav-cta {
+      margin-left: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background-color: var(--blue);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .desktop-nav .nav-cta:hover,
+    .desktop-nav .nav-cta.is-active {
+      background-color: var(--blue-hover);
+      color: #FFFFFF;
+    }
+
+    /* 모바일 햄버거 버튼 */
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 0;
+      border-radius: 12px;
+      background: transparent;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      transition: background-color 0.2s ease;
+    }
+
+    .menu-toggle:hover {
+      background-color: var(--bg-gray);
+    }
+
+    .menu-toggle svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    /* 모바일 메뉴 패널 */
+    .mobile-drawer {
+      position: fixed;
+      top: var(--header-h);
+      left: 0;
+      right: 0;
+      z-index: 99;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 20px 40px rgba(17, 24, 39, 0.12);
+      padding: 16px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: opacity 0.24s var(--ease), transform 0.24s var(--ease), visibility 0.24s;
+    }
+
+    .mobile-drawer.is-open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .mobile-drawer a {
+      padding: 13px 14px;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .mobile-drawer a:hover {
+      background: var(--bg-gray);
+      color: var(--blue);
+    }
+
+    .mobile-drawer .drawer-cta {
+      margin-top: 8px;
+      text-align: center;
+      background: var(--blue);
+      color: #FFFFFF;
+      font-weight: 700;
+      border-radius: 14px;
+    }
+
+    .mobile-drawer .drawer-cta:hover {
+      background: var(--blue-hover);
+      color: #FFFFFF;
+    }
+
+    .drawer-backdrop {
+      position: fixed;
+      inset: var(--header-h) 0 0 0;
+      z-index: 98;
+      background: rgba(17, 24, 39, 0.35);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.24s ease, visibility 0.24s;
+    }
+
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* =========================
+       공통 타이포 · 여백 · 모션
+       ========================= */
+    section {
+      position: relative;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--blue);
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      margin-top: 16px;
+      font-size: clamp(0.975rem, 1.5vw, 1.0625rem);
+      line-height: 1.72;
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .section-desc .line,
+    .hero-desc .line {
+      display: block;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    /* 스크롤 등장 애니메이션 (과하지 않게) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* =========================
+       AI 사진 오른쪽 아래 반짝이 로고 크롭 처리
+       핵심 피사체는 살리면서 우측·하단 모서리 워터마크 완전 제거
+       ========================= */
+    .photo-frame {
+      position: relative;
+      overflow: hidden;
+      background-color: #E8EDF4;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      user-select: none;
+    }
+
+    /* 1번(원룸 박스·가구): 좌측 박스/우측 건조대 유지, 우측 하단 바닥 워터마크 제거 */
+    .crop-hero {
+      object-position: 28% 68%;
+      transform: scale(1.11);
+      transform-origin: 0% 82%;
+    }
+
+    /* 2번(전용 차량 보강재): 트럭 내부 보강재·가전·박스 유지, 우측 도로 워터마크 제거 */
+    .crop-about {
+      object-position: 38% 54%;
+      transform: scale(1.12);
+      transform-origin: 0% 58%;
+    }
+
+    /* 3번(바닥 보호 패드·가구·공구): 책상·선반·침대·공구 유지, 우측 하단 빈 바닥 워터마크 제거 */
+    .crop-service {
+      object-position: 34% 62%;
+      transform: scale(1.12);
+      transform-origin: 6% 78%;
+    }
+
+    /* =========================
+       [섹션 1] 첫 화면 — 흰색 배경
+       ========================= */
+    .hero-section {
+      background: var(--bg-white);
+      padding-top: calc(var(--header-h) + 54px);
+      padding-bottom: 84px;
+    }
+
+    .hero-top {
+      max-width: 760px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 5.2vw, 3.65rem);
+      font-weight: 800;
+      line-height: 1.19;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+    }
+
+    .hero-title .accent-word {
+      color: var(--blue);
+    }
+
+    .hero-desc {
+      margin-top: 20px;
+      font-size: clamp(1rem, 1.6vw, 1.125rem);
+      line-height: 1.72;
+      color: var(--ink-muted);
+    }
+
+    .hero-cta-wrap {
+      margin-top: 32px;
+      max-width: 520px;
+    }
+
+    .btn-primary-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 20px 28px;
+      border: 0;
+      border-radius: 18px;
+      background-color: var(--blue);
+      color: #FFFFFF;
+      font-size: 1.075rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      cursor: pointer;
+      box-shadow: 0 12px 26px rgba(31, 100, 232, 0.24);
+      transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary-pill:hover {
+      background-color: var(--blue-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(31, 100, 232, 0.3);
+    }
+
+    .btn-primary-pill:active {
+      transform: translateY(0);
+    }
+
+    /* 4가지 주요 서비스 둥근 연회색 3D 스타일 아이콘 바 */
+    .quick-icons {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 760px;
+    }
+
+    .quick-icon-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+      padding: 20px 12px;
+      border-radius: 20px;
+      background-color: var(--bg-gray);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .quick-icon-item:hover {
+      background-color: var(--blue-tint);
+      transform: translateY(-3px);
+    }
+
+    .icon-3d-badge {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #FFFFFF 0%, #E7EEF9 100%);
+      box-shadow:
+        0 8px 18px rgba(20, 39, 68, 0.10),
+        inset 0 2px 3px rgba(255, 255, 255, 0.95);
+      display: grid;
+      place-items: center;
+    }
+
+    .icon-3d-badge svg {
+      width: 34px;
+      height: 34px;
+    }
+
+    .quick-icon-label {
+      font-size: 0.925rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    /* 첫 화면 대형 대표 사진 */
+    .hero-visual {
+      margin-top: 44px;
+      border-radius: var(--radius-lg);
+      aspect-ratio: 16 / 9;
+      box-shadow: 0 24px 56px rgba(20, 39, 68, 0.10);
+    }
+
+    /* =========================
+       [섹션 2] 서비스 소개 — 연한 회색 배경, 좌우 2단 분할
+       ========================= */
+    .about-section {
+      background: var(--bg-gray);
+      padding-block: 104px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      align-items: center;
+      gap: 56px;
+    }
+
+    .about-highlights {
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 1px solid #DDE3EC;
+      display: grid;
+      gap: 14px;
+    }
+
+    .about-point {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.975rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .about-point-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--blue-tint);
+      color: var(--blue);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .about-visual {
+      border-radius: var(--radius-lg);
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 20px 44px rgba(20, 39, 68, 0.12);
+    }
+
+    /* =========================
+       [섹션 3] 주요 서비스 안내 — 흰색 배경
+       상단: 꽉 찬 사진 위 큰 글씨 배너 + 하단: 깔끔한 2x2 그리드
+       ========================= */
+    .services-section {
+      background: var(--bg-white);
+      padding-block: 104px;
+    }
+
+    .service-hero-banner {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      min-height: 360px;
+      display: flex;
+      align-items: flex-end;
+      background: var(--navy);
+    }
+
+    .service-banner-bg {
+      position: absolute;
+      inset: 0;
+    }
+
+    .service-banner-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        95deg,
+        rgba(15, 30, 54, 0.88) 0%,
+        rgba(15, 30, 54, 0.68) 52%,
+        rgba(15, 30, 54, 0.22) 100%
+      );
+    }
+
+    .service-banner-content {
+      position: relative;
+      z-index: 2;
+      padding: 48px;
+      max-width: 650px;
+      color: #FFFFFF;
+    }
+
+    .service-banner-content .eyebrow {
+      color: #93BBFF;
+    }
+
+    .service-banner-content .section-title {
+      color: #FFFFFF;
+    }
+
+    .service-banner-content .section-desc {
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    /* 2x2 오픈형 그리드 (과한 테두리 카드 반복 지양, 상단 라인·여백 강조) */
+    .services-grid {
+      margin-top: 52px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 36px 48px;
+    }
+
+    .service-item {
+      padding-top: 26px;
+      border-top: 2px solid var(--line);
+      transition: border-color 0.25s ease;
+    }
+
+    .service-item:hover {
+      border-top-color: var(--blue);
+    }
+
+    .service-item-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .service-num {
+      font-size: 0.875rem;
+      font-weight: 800;
+      color: var(--blue);
+      background: var(--blue-tint);
+      padding: 4px 10px;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+    }
+
+    .service-item h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .service-item p {
+      font-size: 1rem;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    /* =========================
+       [섹션 4] 특징 3가지 — 딥 네이비 배경, 3열 카드
+       ========================= */
+    .features-section {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding-block: 108px;
+    }
+
+    .features-header {
+      max-width: 680px;
+    }
+
+    .features-header .eyebrow {
+      color: #7BB0FF;
+    }
+
+    .features-header .section-title {
+      color: #FFFFFF;
+    }
+
+    .features-header .section-desc {
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    .features-grid {
+      margin-top: 52px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .feature-card {
+      background: var(--navy-card);
+      border-radius: 22px;
+      padding: 36px 30px;
+      transition: transform 0.25s var(--ease), background-color 0.25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      background: #213D67;
+    }
+
+    .feature-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: var(--blue);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 24px rgba(31, 100, 232, 0.35);
+    }
+
+    .feature-icon svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .feature-card p {
+      font-size: 0.975rem;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    /* =========================
+       [섹션 5] 자주 묻는 질문 — 연회색 배경, 비대칭 아코디언
+       ========================= */
+    .faq-section {
+      background: var(--bg-gray-alt);
+      padding-block: 104px;
+    }
+
+    .faq-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    .faq-list {
+      border-top: 1px solid #D8DFE9;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #D8DFE9;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 24px 4px;
+      background: transparent;
+      border: 0;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-question {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.45;
+      letter-spacing: -0.02em;
+      transition: color 0.2s ease;
+    }
+
+    .faq-trigger:hover .faq-question,
+    .faq-item.is-open .faq-question {
+      color: var(--blue);
+    }
+
+    .faq-chevron {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      color: var(--ink-secondary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: transform 0.28s var(--ease), background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+      background: var(--blue);
+      color: #FFFFFF;
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s var(--ease);
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding: 0 4px 24px;
+      font-size: 0.9875rem;
+      line-height: 1.72;
+      color: var(--ink-secondary);
+    }
+
+    /* =========================
+       [섹션 6] 견적 요청 및 이용 안내 — 흰색 배경
+       좌측: 견적 폼 + 우측: 이용 안내 표 & 수도권 네이버 지도 연동
+       ========================= */
+    .quote-section {
+      background: var(--bg-white);
+      padding-block: 104px;
+    }
+
+    .quote-header {
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+
+    .quote-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .quote-form {
+      background: var(--bg-gray);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    /* 출발지 · 도착지 그룹 (주소 + 층수 + 엘리베이터 유무) */
+    .location-group {
+      background: #FFFFFF;
+      border: 1.5px solid #E2E7F0;
+      border-radius: 16px;
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .location-group-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9375rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .location-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: var(--blue-tint);
+      color: var(--blue);
+    }
+
+    .location-badge.is-dest {
+      background: #EEF1F6;
+      color: var(--navy);
+    }
+
+    .location-sub-row {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 12px;
+      align-items: end;
+    }
+
+    .segment-group {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      padding: 4px;
+      border-radius: 13px;
+      background: var(--bg-gray);
+      border: 1.5px solid #DCE2EC;
+    }
+
+    .segment-option {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .segment-option input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .segment-option span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 40px;
+      border-radius: 9px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .segment-option input:checked + span {
+      background: var(--blue);
+      color: #FFFFFF;
+      box-shadow: 0 4px 10px rgba(31, 100, 232, 0.24);
+    }
+
+    .segment-option input:focus-visible + span {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
+    }
+
+    /* 잔짐 포장 방식 선택 카드 */
+    .choice-cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .choice-card {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .choice-card input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .choice-card-body {
+      height: 100%;
+      padding: 15px 16px;
+      border-radius: 14px;
+      background: #FFFFFF;
+      border: 1.5px solid #DCE2EC;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      transition: border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .choice-card:hover .choice-card-body {
+      border-color: #B4C8ED;
+    }
+
+    .choice-card-dot {
+      width: 20px;
+      height: 20px;
+      margin-top: 1px;
+      border-radius: 50%;
+      border: 2px solid #C5CFDF;
+      background: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .choice-card-dot::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      transform: scale(0);
+      transition: transform 0.16s ease;
+    }
+
+    .choice-card-title {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .choice-card-desc {
+      display: block;
+      margin-top: 3px;
+      font-size: 0.8125rem;
+      font-weight: 400;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    .choice-card input:checked + .choice-card-body {
+      border-color: var(--blue);
+      background: var(--blue-tint);
+      box-shadow: 0 4px 12px rgba(31, 100, 232, 0.12);
+    }
+
+    .choice-card input:checked + .choice-card-body .choice-card-dot {
+      border-color: var(--blue);
+      background: var(--blue);
+    }
+
+    .choice-card input:checked + .choice-card-body .choice-card-dot::after {
+      transform: scale(1);
+    }
+
+    .choice-card input:checked + .choice-card-body .choice-card-title {
+      color: var(--navy);
+    }
+
+    .choice-card input:focus-visible + .choice-card-body {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+    }
+
+    .field label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .field input[type="text"],
+    .field input[type="tel"],
+    .field input[type="number"] {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1.5px solid #DCE2EC;
+      border-radius: 13px;
+      background: #FFFFFF;
+      font-size: 0.975rem;
+      color: var(--ink);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 4px rgba(31, 100, 232, 0.12);
+    }
+
+    .field input::placeholder {
+      color: #9CA3AF;
+    }
+
+    /* 사진 파일 첨부 영역 */
+    .upload-box {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 22px 16px;
+      border: 1.5px dashed #B9C6DA;
+      border-radius: 14px;
+      background: #FFFFFF;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .upload-box:hover {
+      border-color: var(--blue);
+      background: var(--blue-tint);
+    }
+
+    .upload-box input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      cursor: pointer;
+    }
+
+    .upload-title {
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .upload-sub {
+      font-size: 0.825rem;
+      color: var(--ink-muted);
+    }
+
+    .upload-previews {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .upload-previews:empty {
+      display: none;
+    }
+
+    .preview-chip {
+      position: relative;
+      width: 72px;
+      height: 72px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+    }
+
+    .preview-chip img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .preview-remove {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      width: 20px;
+      height: 20px;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(17, 24, 39, 0.72);
+      color: #FFFFFF;
+      font-size: 12px;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    /* 체크박스 */
+    .checkbox-field {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 13px;
+      background: #FFFFFF;
+      border: 1.5px solid #DCE2EC;
+      cursor: pointer;
+    }
+
+    .checkbox-field input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--blue);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .checkbox-field span {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .form-feedback {
+      display: none;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: #EAF2FF;
+      color: var(--navy);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .form-feedback.is-visible {
+      display: block;
+    }
+
+    /* 우측 이용 안내 표 & 네이버 지도 영역 */
+    .info-panel {
+      display: grid;
+      gap: 28px;
+    }
+
+    .info-table-wrap h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 2px solid var(--navy);
+    }
+
+    .info-table th,
+    .info-table td {
+      padding: 18px 8px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      font-size: 0.9625rem;
+    }
+
+    .info-table th {
+      width: 104px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .info-table td {
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .info-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .info-link:hover {
+      text-decoration: underline;
+    }
+
+    /* 수도권 네이버 지도 연동 영역 */
+    .map-card {
+      display: block;
+      border-radius: 22px;
+      overflow: hidden;
+      background: linear-gradient(155deg, #EEF4FF 0%, #E2ECF9 100%);
+      padding: 26px;
+      transition: transform 0.22s var(--ease), box-shadow 0.22s ease;
+    }
+
+    .map-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(20, 39, 68, 0.10);
+    }
+
+    .map-visual {
+      width: 100%;
+      height: 170px;
+      border-radius: 14px;
+      background: #FFFFFF;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      position: relative;
+      margin-bottom: 18px;
+    }
+
+    .map-visual svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .map-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .map-card-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .map-card-sub {
+      margin-top: 2px;
+      font-size: 0.875rem;
+      color: var(--ink-secondary);
+    }
+
+    .map-pill {
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.825rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* =========================
+       [섹션 7] 푸터 — 연회색 배경
+       ========================= */
+    .site-footer {
+      background: var(--bg-footer);
+      padding-block: 52px;
+      border-top: 1px solid #DCE3ED;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.025em;
+    }
+
+    .footer-desc {
+      font-size: 0.9375rem;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-meta a {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .footer-meta a:hover {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+
+    .footer-sep {
+      color: #C2CBD8;
+    }
+
+    /* =========================
+       반응형 (태블릿 · 모바일)
+       ========================= */
+    @media (max-width: 960px) {
+      .about-grid,
+      .faq-layout,
+      .quote-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .service-banner-content {
+        padding: 36px 28px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --header-h: 60px;
+      }
+
+      .container {
+        padding-inline: 20px;
+      }
+
+      .desktop-nav {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .hero-section {
+        padding-top: calc(var(--header-h) + 34px);
+        padding-bottom: 60px;
+      }
+
+      .hero-cta-wrap {
+        margin-top: 26px;
+        max-width: 100%;
+      }
+
+      .btn-primary-pill {
+        padding: 18px 20px;
+        font-size: 1rem;
+      }
+
+      .quick-icons {
+        margin-top: 28px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+      }
+
+      .quick-icon-item {
+        padding: 14px 6px;
+        border-radius: 16px;
+        gap: 8px;
+      }
+
+      .icon-3d-badge {
+        width: 44px;
+        height: 44px;
+        border-radius: 13px;
+      }
+
+      .icon-3d-badge svg {
+        width: 26px;
+        height: 26px;
+      }
+
+      .quick-icon-label {
+        font-size: 0.78rem;
+        line-height: 1.28;
+      }
+
+      .hero-visual {
+        margin-top: 28px;
+        border-radius: 20px;
+      }
+
+      .about-section,
+      .services-section,
+      .features-section,
+      .faq-section,
+      .quote-section {
+        padding-block: 72px;
+      }
+
+      .about-visual {
+        border-radius: 20px;
+      }
+
+      .service-hero-banner {
+        min-height: 300px;
+        border-radius: 20px;
+      }
+
+      .service-banner-bg::after {
+        background: linear-gradient(
+          180deg,
+          rgba(15, 30, 54, 0.35) 0%,
+          rgba(15, 30, 54, 0.86) 75%
+        );
+      }
+
+      .service-banner-content {
+        padding: 28px 22px;
+      }
+
+      .services-grid {
+        margin-top: 36px;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .service-item {
+        padding-top: 20px;
+      }
+
+      .feature-card {
+        padding: 28px 24px;
+      }
+
+      .quote-form {
+        padding: 24px 20px;
+        border-radius: 20px;
+      }
+
+      .form-row-2,
+      .location-sub-row,
+      .choice-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .location-group {
+        padding: 16px 14px;
+      }
+
+      .map-card-foot {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 고정 내비게이션 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="소형짐 첫 화면으로 이동">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M12 12L20 7.5M12 12V21M12 12L4 7.5" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>소형짐</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="주요 메뉴">
+        <a href="#about">서비스 소개</a>
+        <a href="#services">주요 서비스</a>
+        <a href="#features">선택 이유</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="#quote" class="nav-cta">견적 문의</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileDrawer">
+        <svg id="menuIconOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg id="menuIconClose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="display:none;">
+          <path d="M6 6l12 12M18 6l-12 12"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- 모바일 메뉴 드로어 -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="모바일 메뉴">
+    <a href="#about">서비스 소개</a>
+    <a href="#services">주요 서비스</a>
+    <a href="#features">선택 이유</a>
+    <a href="#faq">자주 묻는 질문</a>
+    <a href="#quote" class="drawer-cta">견적 문의하기</a>
+  </nav>
+
+  <main>
+    <!-- [섹션 1] 첫 화면 -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-top">
+          <h1 class="hero-title">
+            혼자 옮기기 버거운 짐,<br>
+            <span class="accent-word">소형짐</span>에 맡기세요.
+          </h1>
+          <p class="hero-desc">
+            <span class="line">대형 이사까지는 아니지만 차 없이 옮기기 어려운 짐을 안전하게 옮겨 드립니다.</span>
+            <span class="line">박스 개수나 가구·가전 사진만 올려 주시면 빠르게 견적을 안내해 드립니다.</span>
+          </p>
+          <div class="hero-cta-wrap">
+            <a href="#quote" class="btn-primary-pill">
+              <span>사진·박스 단위로 견적 문의하기</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4가지 주요 서비스 둥근 연회색 3D 스타일 아이콘 가로 배열 -->
+        <div class="quick-icons" aria-label="4가지 주요 서비스 바로가기">
+          <a href="#services" class="quick-icon-item">
+            <span class="icon-3d-badge" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <path d="M20 6L33 13V27L20 34L7 27V13L20 6Z" fill="url(#boxTop)"/>
+                <path d="M20 20L33 13V27L20 34V20Z" fill="url(#boxRight)"/>
+                <path d="M20 20L7 13V27L20 34V20Z" fill="url(#boxLeft)"/>
+                <path d="M13.5 9.5L26.5 16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="boxTop" x1="7" y1="6" x2="33" y2="20" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB"/>
+                  </linearGradient>
+                  <linearGradient id="boxRight" x1="20" y1="13" x2="33" y2="34" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1D4ED8"/><stop offset="1" stop-color="#142744"/>
+                  </linearGradient>
+                  <linearGradient id="boxLeft" x1="7" y1="13" x2="20" y2="34" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#3B82F6"/><stop offset="1" stop-color="#1E40AF"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="quick-icon-label">소형 이사</span>
+          </a>
+
+          <a href="#services" class="quick-icon-item">
+            <span class="icon-3d-badge" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect x="6" y="13" width="18" height="14" rx="4" fill="url(#truckBody)"/>
+                <path d="M24 16H30.5C31.5 16 32.4 16.6 32.8 17.5L35 22V27H24V16Z" fill="#1D3B66"/>
+                <rect x="26.5" y="18.5" width="5.5" height="3.8" rx="1.2" fill="#BFDBFE"/>
+                <circle cx="13" cy="28.5" r="3.5" fill="#111827"/>
+                <circle cx="13" cy="28.5" r="1.4" fill="#E5E7EB"/>
+                <circle cx="29" cy="28.5" r="3.5" fill="#111827"/>
+                <circle cx="29" cy="28.5" r="1.4" fill="#E5E7EB"/>
+                <defs>
+                  <linearGradient id="truckBody" x1="6" y1="13" x2="24" y2="27" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#60A5FA"/><stop offset="1" stop-color="#1F64E8"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="quick-icon-label">중고 가구·가전 운반</span>
+          </a>
+
+          <a href="#services" class="quick-icon-item">
+            <span class="icon-3d-badge" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <path d="M20 6L32 11V20.5C32 27.4 26.8 32.6 20 35C13.2 32.6 8 27.4 8 20.5V11L20 6Z" fill="url(#shieldGrad)"/>
+                <path d="M15 20.5L18.6 24L25.5 16.8" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <defs>
+                  <linearGradient id="shieldGrad" x1="8" y1="6" x2="32" y2="35" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#4F8DF7"/><stop offset="1" stop-color="#142744"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="quick-icon-label">안전 배치</span>
+          </a>
+
+          <a href="#services" class="quick-icon-item">
+            <span class="icon-3d-badge" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <path d="M27.8 9.2C25.2 8.2 22.1 8.9 20.2 11C18.5 12.8 18.1 15.3 18.9 17.5L10.3 26.1C9.2 27.2 9.2 29 10.3 30.1C11.4 31.2 13.2 31.2 14.3 30.1L22.9 21.5C25.1 22.3 27.6 21.8 29.4 20.1C31.4 18.2 32.1 15.1 31.1 12.5L27.5 16.1L24.2 12.8L27.8 9.2Z" fill="url(#wrenchGrad)"/>
+                <defs>
+                  <linearGradient id="wrenchGrad" x1="10" y1="9" x2="31" y2="31" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#60A5FA"/><stop offset="1" stop-color="#1D3B66"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="quick-icon-label">분해·조립 대행</span>
+          </a>
+        </div>
+
+        <!-- 대표 사진 (사진 표 1번: imege/1.webp) -->
+        <div class="photo-frame hero-visual reveal">
+          <img src="imege/1.webp" alt="밝고 깨끗한 원룸 실내에 이사 박스들과 소형 가구가 안전하게 정돈된 모습" class="crop-hero" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- [섹션 2] 서비스 소개 — 연회색 배경, 좌우 2단 분할 -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <span class="eyebrow">서비스 소개</span>
+            <h2 class="section-title">차 없는 1인 가구와 직장인을 위한 맞춤 운반</h2>
+            <p class="section-desc">
+              <span class="line">전용 차량과 가구·가전 보호용 보강재를 갖추고 소중한 짐을 흠집 없이 운반합니다.</span>
+              <span class="line">단순히 문 앞에 내려놓는 것이 아니라, 원하시는 자리까지 안전하게 배치해 드립니다.</span>
+            </p>
+            <div class="about-highlights">
+              <div class="about-point">
+                <span class="about-point-dot" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                </span>
+                <span>전용 차량 및 가구·가전 보호 보강재 상시 구비</span>
+              </div>
+              <div class="about-point">
+                <span class="about-point-dot" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+                </span>
+                <span>현관 앞 하차가 아닌 원하는 실내 위치까지 안전 배치</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 소개 사진 (사진 표 2번: imege/2.webp) -->
+          <div class="photo-frame about-visual reveal">
+            <img src="imege/2.webp" alt="전용 운반 차량 내부에 두툼한 보호 보강재로 감싼 가전과 가구가 안전하게 실려 있는 모습" class="crop-about" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [섹션 3] 주요 서비스 안내 — 흰색 배경, 상단 풀블리드 사진 위 큰 글씨 + 하단 2x2 그리드 -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="service-hero-banner reveal">
+          <div class="photo-frame service-banner-bg">
+            <img src="imege/3.webp" alt="실내 바닥 보호 패드 위에 가구와 조립용 공구가 안전하게 배치된 모습" class="crop-service" loading="lazy">
+          </div>
+          <div class="service-banner-content">
+            <span class="eyebrow">주요 서비스 안내</span>
+            <h2 class="section-title">필요한 만큼만 골라 이용하세요</h2>
+            <p class="section-desc">
+              <span class="line">자취생 원룸 이사부터 중고 거래로 구매한 큰 <span class="nowrap">가전·가구</span> 이동까지 맞춤으로 도와드립니다.</span>
+              <span class="line">직접 하기 막막한 가구와 가전의 분해 및 조립도 대신 진행해 드립니다.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-item reveal">
+            <div class="service-item-head">
+              <span class="service-num">01</span>
+              <h3>소형 이사</h3>
+            </div>
+            <p>대형 이삿짐보다 적은 원룸·자취방 짐 운반</p>
+          </article>
+
+          <article class="service-item reveal">
+            <div class="service-item-head">
+              <span class="service-num">02</span>
+              <h3>중고 가구·가전 운반</h3>
+            </div>
+            <p>차가 없어 옮기기 어려운 중고 거래 물품 이동</p>
+          </article>
+
+          <article class="service-item reveal">
+            <div class="service-item-head">
+              <span class="service-num">03</span>
+              <h3>안전 운반 및 배치</h3>
+            </div>
+            <p>전용 보강재로 보호 이동 후 원하는 위치에 배치</p>
+          </article>
+
+          <article class="service-item reveal">
+            <div class="service-item-head">
+              <span class="service-num">04</span>
+              <h3>분해·조립 대행</h3>
+            </div>
+            <p>직접 분해·조립하기 어려운 가구 및 가전 작업 대행</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- [섹션 4] 특징 3가지 — 딥 네이비 배경, 3열 카드 -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="features-header reveal">
+          <span class="eyebrow">소형짐을 선택하는 이유</span>
+          <h2 class="section-title">작은 짐도 꼼꼼하게 옮깁니다</h2>
+          <p class="section-desc">
+            <span class="line">보강재 구비부터 분해·조립, 실내 배치까지 혼자 하기 어려운 과정을 함께 해결합니다.</span>
+            <span class="line">수도권 전 지역 어디서나 간편하게 사진 한 장으로 견적을 확인해 보세요.</span>
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>보강재 완비 안전 운반</h3>
+            <p>전용 차량과 가구·가전용 보호 보강재를 항상 구비해 안전하게 이동합니다.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5"/>
+                <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/>
+                <path d="M9 21v-6h6v6"/>
+              </svg>
+            </div>
+            <h3>원하는 자리까지 배치</h3>
+            <p>현관 앞 하차가 아니라 고객님이 원하시는 공간에 직접 배치해 드립니다.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>분해·조립 대행 가능</h3>
+            <p>혼자서 분해하거나 조립하기 어려운 가구와 가전도 대신 처리해 드립니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- [섹션 5] 자주 묻는 질문 — 연회색 배경, 비대칭 아코디언 -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="reveal">
+            <span class="eyebrow">자주 묻는 질문</span>
+            <h2 class="section-title">궁금한 점을 미리 확인하세요</h2>
+            <p class="section-desc">
+              <span class="line">견적 문의 방법부터 운행 지역, 운영 시간 외 이용 기준까지 자주 물어보시는 내용을 모았습니다.</span>
+              <span class="line">추가로 궁금한 사항은 아래 견적 문의 칸에 편하게 남겨 주세요.</span>
+            </p>
+          </div>
+
+          <div class="faq-list reveal" id="faqList">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span class="faq-question">Q. 견적은 어떻게 문의하나요?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">A. 옮기실 짐의 박스 개수나 가구·가전 사진을 첨부해 보내 주시면 확인 후 안내해 드립니다.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-question">Q. 어느 지역까지 이용할 수 있나요?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">A. 수도권 전 지역 운행이 가능합니다.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-question">Q. 오후 7시 이후나 이른 아침에도 가능한가요?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">A. 기본 운영 시간은 오전 8시~오후 7시이며, 그 외 시간은 할증 적용 시 이용 가능합니다.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-question">Q. 침대나 책상 분해·조립도 해 주시나요?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p class="faq-answer">A. 네, 고객님이 직접 하시기 어려운 가구·가전 분해 및 조립 대행 서비스를 함께 운영하고 있습니다.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [섹션 6] 견적 요청 및 이용 안내 — 흰색 배경, 폼 + 표 + 지도 -->
+    <section id="quote" class="quote-section">
+      <div class="container">
+        <div class="quote-header reveal">
+          <span class="eyebrow">견적 요청 및 이용 안내</span>
+          <h2 class="section-title">사진이나 박스 개수만 알려 주세요</h2>
+          <p class="section-desc">
+            <span class="line">옮기실 짐의 양(박스 단위)이나 가구·가전 사진을 첨부해 주시면 확인 후 연락드리겠습니다.</span>
+            <span class="line">수도권 전 지역, 오전 8시부터 오후 7시까지 운영합니다. (외 시간은 할증 적용 시 가능)</span>
+          </p>
+        </div>
+
+        <div class="quote-grid">
+          <!-- 견적 문의 폼 -->
+          <form class="quote-form reveal" id="quoteForm" novalidate>
+            <!-- 출발지 (주소 · 층수 · 엘리베이터 유무) -->
+            <div class="location-group">
+              <div class="location-group-head">
+                <span class="location-badge">출발지</span>
+                <span>짐을 싣는 곳</span>
+              </div>
+              <div class="field">
+                <label for="origin">출발지 주소·지역</label>
+                <input type="text" id="origin" name="origin" placeholder="출발 지역을 입력해 주세요" required>
+              </div>
+              <div class="location-sub-row">
+                <div class="field">
+                  <label for="originFloor">출발지 층수</label>
+                  <input type="text" id="originFloor" name="originFloor" placeholder="몇 층인지 입력 (예: 반지하, 지상)">
+                </div>
+                <div class="field">
+                  <label>엘리베이터 유무</label>
+                  <div class="segment-group" role="radiogroup" aria-label="출발지 엘리베이터 유무">
+                    <label class="segment-option">
+                      <input type="radio" name="originElevator" value="있음">
+                      <span>있음</span>
+                    </label>
+                    <label class="segment-option">
+                      <input type="radio" name="originElevator" value="없음">
+                      <span>없음</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 도착지 (주소 · 층수 · 엘리베이터 유무) -->
+            <div class="location-group">
+              <div class="location-group-head">
+                <span class="location-badge is-dest">도착지</span>
+                <span>짐을 내리는 곳</span>
+              </div>
+              <div class="field">
+                <label for="destination">도착지 주소·지역</label>
+                <input type="text" id="destination" name="destination" placeholder="도착 지역을 입력해 주세요" required>
+              </div>
+              <div class="location-sub-row">
+                <div class="field">
+                  <label for="destFloor">도착지 층수</label>
+                  <input type="text" id="destFloor" name="destFloor" placeholder="몇 층인지 입력 (예: 반지하, 지상)">
+                </div>
+                <div class="field">
+                  <label>엘리베이터 유무</label>
+                  <div class="segment-group" role="radiogroup" aria-label="도착지 엘리베이터 유무">
+                    <label class="segment-option">
+                      <input type="radio" name="destElevator" value="있음">
+                      <span>있음</span>
+                    </label>
+                    <label class="segment-option">
+                      <input type="radio" name="destElevator" value="없음">
+                      <span>없음</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="boxCount">짐 양 (박스 개수)</label>
+              <input type="text" id="boxCount" name="boxCount" placeholder="박스 개수나 가구·가전을 입력해 주세요">
+            </div>
+
+            <div class="field">
+              <label>잔짐 포장 방식</label>
+              <div class="choice-cards" role="radiogroup" aria-label="잔짐 포장 방식 선택">
+                <label class="choice-card">
+                  <input type="radio" name="packingType" value="고객 직접 포장">
+                  <span class="choice-card-body">
+                    <span class="choice-card-dot" aria-hidden="true"></span>
+                    <span>
+                      <span class="choice-card-title">고객 직접 포장</span>
+                      <span class="choice-card-desc">잔짐을 직접 포장해 두시는 경우</span>
+                    </span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="packingType" value="잔짐 포장 대행">
+                  <span class="choice-card-body">
+                    <span class="choice-card-dot" aria-hidden="true"></span>
+                    <span>
+                      <span class="choice-card-title">잔짐 포장 대행</span>
+                      <span class="choice-card-desc">잔짐 포장까지 대행을 원하시는 경우</span>
+                    </span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>잔짐 정리 방식</label>
+              <div class="choice-cards" role="radiogroup" aria-label="잔짐 정리 방식 선택">
+                <label class="choice-card">
+                  <input type="radio" name="unpackingType" value="고객 직접 정리">
+                  <span class="choice-card-body">
+                    <span class="choice-card-dot" aria-hidden="true"></span>
+                    <span>
+                      <span class="choice-card-title">고객 직접 정리</span>
+                      <span class="choice-card-desc">잔짐을 직접 정리하시는 경우</span>
+                    </span>
+                  </span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="unpackingType" value="잔짐 정리 대행">
+                  <span class="choice-card-body">
+                    <span class="choice-card-dot" aria-hidden="true"></span>
+                    <span>
+                      <span class="choice-card-title">잔짐 정리 대행</span>
+                      <span class="choice-card-desc">잔짐 정리까지 대행을 원하시는 경우</span>
+                    </span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="photoInput">가구·가전 사진 첨부</label>
+              <div class="upload-box">
+                <input type="file" id="photoInput" name="photos" accept="image/*" multiple>
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F64E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <circle cx="8.5" cy="10.5" r="1.5"/>
+                  <path d="M21 15l-5-5L5 21"/>
+                </svg>
+                <span class="upload-title">사진 파일을 선택하거나 끌어다 놓으세요</span>
+                <span class="upload-sub">여러 장 첨부 가능 (JPG, PNG, WEBP)</span>
+              </div>
+              <div class="upload-previews" id="uploadPreviews" aria-live="polite"></div>
+            </div>
+
+            <label class="checkbox-field" for="needAssembly">
+              <input type="checkbox" id="needAssembly" name="needAssembly">
+              <span>가구·가전 분해·조립 대행이 필요합니다</span>
+            </label>
+
+            <div class="field">
+              <label for="phone">연락처</label>
+              <input type="tel" id="phone" name="phone" placeholder="연락받으실 전화번호를 입력해 주세요" required>
+            </div>
+
+            <button type="submit" class="btn-primary-pill">견적 요청 보내기</button>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+
+          <!-- 이용 안내 표 + 수도권 네이버 지도 링크 -->
+          <div class="info-panel reveal">
+            <div class="info-table-wrap">
+              <h3>이용 안내</h3>
+              <table class="info-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">운행 지역</th>
+                    <td>
+                      <a href="https://map.naver.com/p/search/%EC%88%98%EB%8F%84%EA%B6%8C" target="_blank" rel="noopener noreferrer" class="info-link">
+                        <span>수도권 전 지역</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">운영 시간</th>
+                    <td>오전 8:00 ~ 오후 7:00<br><span style="font-weight:400; color:#6B7280; font-size:0.9rem;">(그 외 시간은 할증 적용 시 가능)</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">전화번호</th>
+                    <td>
+                      <a href="tel:010-0000-0000" class="info-link" title="누르면 전화 앱으로 연결됩니다">
+                        <span>[전화번호 입력]</span>
+                      </a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <a href="https://map.naver.com/p/search/%EC%88%98%EB%8F%84%EA%B6%8C" target="_blank" rel="noopener noreferrer" class="map-card" aria-label="네이버 지도에서 수도권 전 지역 운행 권역 보기">
+              <div class="map-visual" aria-hidden="true">
+                <svg viewBox="0 0 360 170" fill="none">
+                  <rect width="360" height="170" fill="#F8FAFD"/>
+                  <!-- 도로 그리드 느낌 -->
+                  <path d="M0 44H360M0 118H360M86 0V170M254 0V170" stroke="#E5ECF5" stroke-width="1.5"/>
+                  <path d="M40 150C105 112 165 88 220 78C268 70 310 42 342 22" stroke="#D2E2FA" stroke-width="7" stroke-linecap="round"/>
+                  <!-- 수도권 권역 원형 범위 -->
+                  <circle cx="180" cy="86" r="58" fill="rgba(31, 100, 232, 0.11)" stroke="#1F64E8" stroke-width="1.5" stroke-dasharray="5 5"/>
+                  <circle cx="180" cy="86" r="28" fill="rgba(31, 100, 232, 0.18)"/>
+                  <!-- 중앙 핀 -->
+                  <path d="M180 56C171.7 56 165 62.7 165 71C165 82.2 180 98 180 98C180 98 195 82.2 195 71C195 62.7 188.3 56 180 56Z" fill="#1F64E8"/>
+                  <circle cx="180" cy="71" r="5.5" fill="#FFFFFF"/>
+                  <text x="180" y="132" text-anchor="middle" fill="#142744" font-size="12" font-weight="700" font-family="Pretendard, sans-serif">수도권 전 지역 운행</text>
+                </svg>
+              </div>
+              <div class="map-card-foot">
+                <div>
+                  <div class="map-card-title">수도권 전 지역 운행</div>
+                  <div class="map-card-sub">눌러서 네이버 지도로 열기</div>
+                </div>
+                <span class="map-pill">네이버 지도</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- [섹션 7] 맨 아래 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-title">소형짐</div>
+      <p class="footer-desc">수도권 소형 짐 안전 운반 및 가구·가전 분해·조립·배치 서비스</p>
+      <div class="footer-meta">
+        <span>연락처: <a href="tel:010-0000-0000">[전화번호 입력]</a></span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span>SNS: <a href="#quote">[링크 입력]</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const header = document.getElementById('siteHeader');
+      const menuToggle = document.getElementById('menuToggle');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const drawerBackdrop = document.getElementById('drawerBackdrop');
+
+      // 스크롤 시 헤더 그림자 & 현재 메뉴 활성화
+      const navLinks = Array.from(document.querySelectorAll('.desktop-nav a[href^="#"]'));
+      const sections = navLinks
+        .map((link) => document.querySelector(link.getAttribute('href')))
+        .filter(Boolean);
+
+      function onScroll() {
+        header.classList.toggle('is-scrolled', window.scrollY > 12);
+
+        const scrollPos = window.scrollY + 140;
+        let currentId = '';
+        for (const sec of sections) {
+          if (sec.offsetTop <= scrollPos) {
+            currentId = sec.id;
+          }
+        }
+        navLinks.forEach((link) => {
+          const isMatch = link.getAttribute('href') === '#' + currentId;
+          link.classList.toggle('is-active', isMatch && !link.classList.contains('nav-cta'));
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // 모바일 햄버거 메뉴 열기/닫기
+      function setDrawer(open) {
+        mobileDrawer.classList.toggle('is-open', open);
+        drawerBackdrop.classList.toggle('is-open', open);
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+        menuIconOpen.style.display = open ? 'none' : 'block';
+        menuIconClose.style.display = open ? 'block' : 'none';
+      }
+
+      menuToggle.addEventListener('click', () => {
+        setDrawer(!mobileDrawer.classList.contains('is-open'));
+      });
+
+      drawerBackdrop.addEventListener('click', () => setDrawer(false));
+
+      mobileDrawer.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setDrawer(false));
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && mobileDrawer.classList.contains('is-open')) {
+          setDrawer(false);
+        }
+      });
+
+      // 스크롤 등장 모션 (과하지 않게)
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+        );
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // FAQ 아코디언
+      const faqItems = document.querySelectorAll('#faqList .faq-item');
+      faqItems.forEach((item) => {
+        const btn = item.querySelector('.faq-trigger');
+        btn.addEventListener('click', () => {
+          const isOpen = item.classList.contains('is-open');
+          faqItems.forEach((other) => {
+            other.classList.remove('is-open');
+            other.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.classList.add('is-open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      // 견적 문의 사진 첨부 미리보기
+      const photoInput = document.getElementById('photoInput');
+      const uploadPreviews = document.getElementById('uploadPreviews');
+      let selectedFiles = [];
+
+      function renderPreviews() {
+        uploadPreviews.innerHTML = '';
+        selectedFiles.forEach((file, idx) => {
+          const chip = document.createElement('div');
+          chip.className = 'preview-chip';
+
+          const img = document.createElement('img');
+          img.alt = file.name;
+          img.src = URL.createObjectURL(file);
+          img.onload = () => URL.revokeObjectURL(img.src);
+
+          const removeBtn = document.createElement('button');
+          removeBtn.type = 'button';
+          removeBtn.className = 'preview-remove';
+          removeBtn.setAttribute('aria-label', file.name + ' 삭제');
+          removeBtn.textContent = '×';
+          removeBtn.addEventListener('click', () => {
+            selectedFiles.splice(idx, 1);
+            renderPreviews();
+          });
+
+          chip.appendChild(img);
+          chip.appendChild(removeBtn);
+          uploadPreviews.appendChild(chip);
+        });
+      }
+
+      photoInput.addEventListener('change', (e) => {
+        const files = Array.from(e.target.files || []);
+        files.forEach((f) => {
+          if (f.type.startsWith('image/')) {
+            selectedFiles.push(f);
+          }
+        });
+        photoInput.value = '';
+        renderPreviews();
+      });
+
+      // 견적 요청 폼 제출 안내
+      const quoteForm = document.getElementById('quoteForm');
+      const formFeedback = document.getElementById('formFeedback');
+
+      quoteForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const origin = quoteForm.origin.value.trim();
+        const originFloor = quoteForm.originFloor.value.trim();
+        const originElevator = quoteForm.querySelector('input[name="originElevator"]:checked')?.value || '';
+        const destination = quoteForm.destination.value.trim();
+        const destFloor = quoteForm.destFloor.value.trim();
+        const destElevator = quoteForm.querySelector('input[name="destElevator"]:checked')?.value || '';
+        const boxCount = quoteForm.boxCount.value.trim();
+        const packingType = quoteForm.querySelector('input[name="packingType"]:checked')?.value || '';
+        const unpackingType = quoteForm.querySelector('input[name="unpackingType"]:checked')?.value || '';
+        const phone = quoteForm.phone.value.trim();
+        const needAssembly = quoteForm.needAssembly.checked;
+
+        if (!origin || !destination || !phone) {
+          formFeedback.textContent = '출발지, 도착지, 연락처를 모두 입력해 주세요.';
+          formFeedback.classList.add('is-visible');
+          return;
+        }
+
+        const formatPlace = (addr, floor, elev) => {
+          const details = [
+            floor || null,
+            elev ? '엘리베이터 ' + elev : null
+          ].filter(Boolean);
+          return details.length ? addr + ' (' + details.join(', ') + ')' : addr;
+        };
+
+        const summaryParts = [
+          formatPlace(origin, originFloor, originElevator) + ' → ' + formatPlace(destination, destFloor, destElevator),
+          boxCount ? '짐 양: ' + boxCount : null,
+          packingType ? '잔짐 포장: ' + packingType : null,
+          unpackingType ? '잔짐 정리: ' + unpackingType : null,
+          selectedFiles.length ? '첨부 사진 ' + selectedFiles.length + '장' : null,
+          needAssembly ? '분해·조립 대행 포함' : null
+        ].filter(Boolean);
+
+        formFeedback.textContent =
+          '견적 요청 내용이 접수되었습니다. (' +
+          summaryParts.join(' · ') +
+          ') 확인 후 입력하신 연락처로 안내해 드리겠습니다.';
+        formFeedback.classList.add('is-visible');
+        quoteForm.reset();
+        selectedFiles = [];
+        renderPreviews();
+      });
+    })();
+  </script>
+</body>
+</html>
